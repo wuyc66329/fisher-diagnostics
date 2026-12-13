@@ -1,0 +1,48 @@
+{
+  "mode": "diagnose_only",
+  "provider": "GradientMomentProvider",
+  "every": 5,
+  "warmup_frac": 0.5,
+  "tail_every": 10,
+  "total_steps": 30,
+  "layer_pattern": null,
+  "groups": {
+    "input": [
+      "input.weight",
+      "input.bias"
+    ],
+    "encoder.layers.0": [
+      "encoder.layers.0.self_attn.in_proj_weight",
+      "encoder.layers.0.self_attn.in_proj_bias",
+      "encoder.layers.0.self_attn.out_proj.weight",
+      "encoder.layers.0.self_attn.out_proj.bias",
+      "encoder.layers.0.linear1.weight",
+      "encoder.layers.0.linear1.bias",
+      "encoder.layers.0.linear2.weight",
+      "encoder.layers.0.linear2.bias",
+      "encoder.layers.0.norm1.weight",
+      "encoder.layers.0.norm1.bias",
+      "encoder.layers.0.norm2.weight",
+      "encoder.layers.0.norm2.bias"
+    ],
+    "encoder.layers.1": [
+      "encoder.layers.1.self_attn.in_proj_weight",
+      "encoder.layers.1.self_attn.in_proj_bias",
+      "encoder.layers.1.self_attn.out_proj.weight",
+      "encoder.layers.1.self_attn.out_proj.bias",
+      "encoder.layers.1.linear1.weight",
+      "encoder.layers.1.linear1.bias",
+      "encoder.layers.1.linear2.weight",
+      "encoder.layers.1.linear2.bias",
+      "encoder.layers.1.norm1.weight",
+      "encoder.layers.1.norm1.bias",
+      "encoder.layers.1.norm2.weight",
+      "encoder.layers.1.norm2.bias"
+    ],
+    "readout": [
+      "readout.weight",
+      "readout.bias"
+    ]
+  },
+  "scope": "Heuristic per-group moment proxy; inspect trends before intervention."
+}

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this diagnostic toolkit, please cite this software."
+title: "fisher-diagnostics: per-layer Fisher information vital signs for diagnostic AI"
+version: 0.3.0
+date-released: 2026-12-13
+license: MIT
+authors:
+  - name: "fisher-diagnostics contributors"
+# Add repository-code after the real GitHub URL exists.
+# Add a DOI only after Zenodo has minted it.

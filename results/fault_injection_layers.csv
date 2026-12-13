@@ -1,0 +1,4 @@
+demo,mode,layer,mean_post_fault_lr,clamp_budget_share,is_faulted_layer
+fault_injection_layer,diagnostic,fc1,0.021356745634999327,0.26732203627788914,False
+fault_injection_layer,diagnostic,fc2,0.012198708198430214,0.35279225501267775,True
+fault_injection_layer,diagnostic,fc3,0.009295675224912798,0.37988570870943306,False

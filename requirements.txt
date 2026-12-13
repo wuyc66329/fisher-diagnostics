@@ -1,0 +1,6 @@
+numpy>=1.24
+matplotlib>=3.7
+torch>=2.1
+pytest>=7.4
+# Optional for demos/03_cnn_mnist.py:
+# torchvision>=0.16

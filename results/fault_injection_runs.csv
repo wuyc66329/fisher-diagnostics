@@ -1,0 +1,4 @@
+demo,mode,final_loss,recovered,recovery_step,effective_steps_to_recover
+fault_injection,blind,5.850672721862793,False,,250
+fault_injection,uniform,0.010038034990429878,False,,250
+fault_injection,diagnostic,0.00466194236651063,True,462,212
