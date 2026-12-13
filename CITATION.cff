@@ -8,3 +8,7 @@ authors:
   - name: "fisher-diagnostics contributors"
 # Add repository-code after the real GitHub URL exists.
 # Add a DOI only after Zenodo has minted it.
+repository-code: "https://github.com/wuyc66329/fisher-diagnostics"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25143320"
